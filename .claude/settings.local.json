@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(curl:*)",
+      "Bash(pio boards:*)",
+      "Bash(pio run:*)",
+      "Read(//Users/jrivera/.platformio/packages/tool-esptoolpy/**)",
+      "Bash(/Users/jrivera/.platformio/packages/tool-esptoolpy/esptool.py:*)",
+      "Bash(/opt/homebrew/Cellar/platformio/6.1.18_3/libexec/bin/python:*)",
+      "Bash(cat:*)",
+      "Bash(docker images:*)",
+      "Bash(gh repo view:*)",
+      "Bash(gh api:*)",
+      "Bash(krate help:*)",
+      "Bash(krate build:*)",
+      "Bash(pio pkg install:*)",
+      "Bash(pio device list:*)",
+      "Bash(krate ota:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
